@@ -1,0 +1,9 @@
+Bloom & Home — Customer assistance FAQ (fictional demo, version 1)
+
+The customer support team operates Monday to Friday, 9 AM to 5 PM UAE time.
+
+To request a human agent, use the customer support contact form in the store. This fictional demo cannot send messages, access orders or issue refunds.
+
+Orders can be changed or cancelled before dispatch by contacting customer support. After dispatch, the returns policy applies.
+
+Order status and payment disputes must be handled by a human support representative.

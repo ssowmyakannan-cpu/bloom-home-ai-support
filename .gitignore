@@ -1,0 +1,63 @@
+# Virtual environments, local Python artifacts
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.coverage
+htmlcov/
+.mypy_cache/
+.ruff_cache/
+.DS_Store
+# Local credentials (commit only the example)
+.env
+.env.*
+!.env.example
+.streamlit/secrets.toml
+.streamlit/secrets.*.toml
+!.streamlit/secrets.example.toml
+*.pem
+*.key
+# Private data, vector stores and local database sidecars
+support_data/
+chroma_db/
+*.db
+*.db-*
+*.sqlite
+*.sqlite-*
+*.sqlite3
+*.sqlite3-*
+# Local archives, backups and logs
+*.zip
+*.bak
+*.log
+
+# Credentials
+.env
+.env.*
+!.env.example
+.streamlit/secrets.toml
+secrets.toml
+*.pem
+*.key
+
+# Virtual environments
+.venv/
+venv/
+
+# Local databases and conversations
+*.db
+*.db-*
+*.sqlite
+*.sqlite3
+*.sqlite*
+chroma_db/
+data/
+
+# Cache and temporary files
+__pycache__/
+.pytest_cache/
+*.pyc
+*.log
+*.bak
+.DS_Store
